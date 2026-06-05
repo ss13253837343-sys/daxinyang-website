@@ -1,0 +1,24 @@
+{
+  "name": "daxinyang-backend",
+  "version": "1.0.0",
+  "description": "大信阳官网后端 API",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server-simple.js",
+    "dev-sqlite": "nodemon src/server.js",
+    "start": "node src/server-simple.js",
+    "start-sqlite": "node src/server.js",
+    "db:init": "node src/scripts/initDatabase.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["daxinyang", "backend", "api"],
+  "author": "",
+  "license": "MIT"
+}
